@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Najath</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle at top, #ffecd2, #fcb69f);
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        .card {
+            background: linear-gradient(180deg, #ffffff, #fff6f0);
+            padding: 35px 30px 45px;
+            border-radius: 24px;
+            text-align: center;
+            max-width: 420px;
+            width: 92%;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+            position: relative;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            inset: -3px;
+            border-radius: 26px;
+            background: linear-gradient(135deg, #ff6a00, #ee0979, #ff6a00);
+            z-index: -1;
+        }
+
+        .photo-wrapper {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            padding: 6px;
+            background: linear-gradient(135deg, #ff6a00, #ee0979);
+        }
+
+        .photo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            background: #fff;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 42px;
+            color: #ee0979;
+            margin: 10px 0 5px;
+        }
+
+        .name {
+            font-size: 24px;
+            font-weight: 600;
+            color: #ff6a00;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            font-size: 18px;
+            color: #444;
+            line-height: 1.6;
+            margin-top: 10px;
+        }
+
+        .hearts span {
+            position: absolute;
+            color: rgba(238, 9, 121, 0.25);
+            font-size: 22px;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes float {
+            from { transform: translateY(100vh) scale(0.8); }
+            to { transform: translateY(-10vh) scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hearts">
+        <span style="left:10%; animation-delay:0s">❤</span>
+        <span style="left:30%; animation-delay:2s">❤</span>
+        <span style="left:50%; animation-delay:4s">❤</span>
+        <span style="left:70%; animation-delay:1s">❤</span>
+        <span style="left:90%; animation-delay:3s">❤</span>
+    </div>
+
+    <div class="card">
+        <!-- Place your brother's photo in the same folder and rename it as najath.jpg -->
+        <div class="photo-wrapper">
+            <img src="assets/WhatsApp Image 2025-12-15 at 10.38.59 AM.jpeg" alt="Najath">
+        </div>
+        <h1>Happy Birthday</h1>
+        <div class="name">Najath</div>
+        <div class="message">Happy Birthday My dear Brother</div>
+         <p class="name">Wishing you a fantastic day filled with joy and love!</p>
+         <p class="name">From your sibling</p>
+    </div>
+
+</body>
+</html>
